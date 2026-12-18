@@ -80,6 +80,7 @@ p { margin: 0 0 1em; }
   display: flex; flex-direction: column; justify-content: flex-end;
   padding: 140px 0 56px; overflow: hidden; isolation: isolate;
 }
+.hero > .container { width: 100%; }
 .hero-bg { position: absolute; inset: 0; z-index: -1; }
 .hero-bg::before {
   content: ""; position: absolute; inset: 0;
@@ -147,18 +148,6 @@ p { margin: 0 0 1em; }
 .grid p { color: var(--dim); font-size: 15.5px; margin: 0; }
 .grid .big { font-family: var(--display); font-size: 64px; letter-spacing: -0.04em; line-height: 1; color: var(--text); margin-bottom: 14px; }
 
-/* Team */
-.team { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.person { border: 1px solid var(--line); padding: 36px; border-radius: 4px; background: var(--bg-2); }
-.person .role { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent-2); }
-.person h3 { font-size: 26px; margin: 14px 0 14px; line-height: 1.15; letter-spacing: -0.025em; }
-.person p { color: var(--dim); font-size: 15.5px; margin-bottom: 18px; }
-.person { display: flex; flex-direction: column; }
-.person p { margin-bottom: 28px; }
-.person ul { list-style: none; padding: 0; margin: auto 0 0; border-top: 1px solid var(--line); }
-.person li { font-size: 14px; color: var(--text); padding: 11px 0; border-bottom: 1px solid var(--line); }
-.person li:last-child { border-bottom: 0; padding-bottom: 0; }
-
 /* CTA */
 .cta { position: relative; overflow: hidden; padding: 160px 0 150px; border-top: 1px solid var(--line); isolation: isolate; }
 .cta::before { content: ""; position: absolute; inset: 0; z-index: -1; background: radial-gradient(45% 80% at 50% 100%, rgba(43, 102, 255, .3), transparent 70%); }
@@ -209,7 +198,7 @@ p { margin: 0 0 1em; }
   .section-head, .row { grid-template-columns: 1fr; gap: 18px; }
   .section-head { margin-bottom: 48px; }
   .grid { grid-template-columns: 1fr 1fr; }
-  .team, .duo, .contact-grid { grid-template-columns: 1fr; }
+  .duo, .contact-grid { grid-template-columns: 1fr; }
   .contact-grid { gap: 48px; }
   .hero-meta { grid-template-columns: 1fr 1fr; row-gap: 20px; }
 }
@@ -232,7 +221,7 @@ p { margin: 0 0 1em; }
   .section { padding: 80px 0; }
   .statement, .cta { padding: 88px 0; }
   .row { padding: 36px 0; }
-  .duo > div, .person { padding: 32px 24px; }
+  .duo > div { padding: 32px 24px; }
   .grid { grid-template-columns: 1fr; }
   .grid > div { min-height: 0; padding: 32px 24px; }
   .grid .k { padding-bottom: 28px; }

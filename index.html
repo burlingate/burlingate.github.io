@@ -12,7 +12,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/site.css?v=8">
+  <script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+  <link rel="stylesheet" href="css/site.css?v=9">
 </head>
 <body>
 
@@ -30,23 +31,30 @@
   </header>
 
   <section class="hero">
-    <div class="hero-bg" aria-hidden="true"></div>
-    <div class="container">
-      <div class="label"><span class="dot"></span>Silicon Valley · Korea ↔ U.S.</div>
-      <h1>Put AI to work<span class="muted">.</span></h1>
-      <div class="hero-foot">
-        <p>Burlingate is a Silicon Valley AI firm. We lead AI transformation and cross-border go-to-market, train teams and founders, and back the deep-tech companies building what comes next.</p>
-        <div class="hero-actions">
+    <div class="hero-stage">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-copy">
+          <h1>Put AI to work<span class="muted">.</span></h1>
+          <p>AI transformation and cross-border growth, from Silicon Valley.</p>
           <a class="btn btn-light" href="contact.html">Start a conversation <span class="arr">→</span></a>
-          <a class="btn btn-line" href="#what">What we do</a>
         </div>
+        <nav class="flow" aria-label="Business areas">
+          <canvas aria-hidden="true"></canvas>
+          <img src="img/brand/mark-white.svg" alt="" width="44" height="40">
+          <div class="flow-caption" aria-hidden="true">
+            <span>Transform with AI.</span>
+            <span>Train teams and founders.</span>
+            <span>Back early-stage AI.</span>
+            <span>Connect Korea and the U.S.</span>
+          </div>
+          <a href="#consulting">Consulting</a>
+          <a href="#education">Education</a>
+          <a href="#investment">Investment</a>
+          <a href="#bridge">Bridge</a>
+        </nav>
       </div>
-      <div class="hero-meta">
-        <div>Consulting<strong>AI adoption strategy</strong><strong>AI transformation (AX)</strong><strong>Cross-border</strong><strong>Go-to-market (GTM)</strong></div>
-        <div>Education<strong>Talent development</strong><strong>Entrepreneurship</strong><strong>AI adoption</strong><strong>Fundraising</strong></div>
-        <div>Investment<strong>Early-stage AI deep tech</strong></div>
-        <div>Bridge<strong>Korea ↔ United States</strong></div>
-      </div>
+      <div class="hero-hint" aria-hidden="true"></div>
     </div>
   </section>
 
@@ -64,25 +72,32 @@
         <h2>Transform with AI. Grow across borders.</h2>
       </div>
       <div class="rows">
-        <div class="row reveal">
+        <div class="row reveal" id="consulting">
           <div><div class="idx">01</div><h3>AI &amp; Cross-Border Consulting</h3></div>
           <div>
-            <p>We guide companies through AI transformation (AX), from adoption strategy to putting AI into operations and products. For companies working between Asia and the U.S., we also lead go-to-market, business development and corporate development, with introductions to Silicon Valley partners.</p>
-            <ul><li>AI adoption strategy</li><li>AI transformation (AX)</li><li>Operations &amp; product</li><li>Cross-border GTM (Asia ↔ U.S.)</li><li>Business development</li><li>Corporate development</li><li>Partner introductions</li></ul>
+            <p>We guide companies through AI transformation (AX), from adoption strategy to putting AI into operations and products. For companies working between Asia and the U.S., we also lead go-to-market, business development and corporate development.</p>
+            <ul><li>AI adoption strategy</li><li>AI transformation (AX)</li><li>Operations &amp; product</li><li>Cross-border GTM (Asia ↔ U.S.)</li><li>Business development</li><li>Corporate development</li></ul>
           </div>
         </div>
-        <div class="row reveal">
+        <div class="row reveal" id="education">
           <div><div class="idx">02</div><h3>AI &amp; Founder Education</h3></div>
           <div>
             <p>Programs in AI adoption, entrepreneurship and fundraising for developers, founders and professionals, built on real Silicon Valley cases so that people can use what they learn right away.</p>
             <ul><li>AI adoption</li><li>Entrepreneurship</li><li>Fundraising</li><li>Talent development</li><li>Silicon Valley case studies</li></ul>
           </div>
         </div>
-        <div class="row reveal">
+        <div class="row reveal" id="investment">
           <div><div class="idx">03</div><h3>Early-Stage Investment</h3></div>
           <div>
             <p>We invest in early-stage AI deep-tech companies and support them beyond capital, with U.S. market entry, local networks and product direction.</p>
             <ul><li>AI deep tech</li><li>Pre-seed &amp; seed</li><li>Go-to-market</li><li>Product direction</li></ul>
+          </div>
+        </div>
+        <div class="row reveal" id="bridge">
+          <div><div class="idx">04</div><h3>Korea ↔ U.S. Bridge</h3></div>
+          <div>
+            <p>We connect companies, founders and investors in Korea and the U.S., with local networks and introductions to Silicon Valley partners. It is what ties our consulting, education and investment together.</p>
+            <ul><li>Korea ↔ United States</li><li>U.S. market entry</li><li>Silicon Valley network</li><li>Partner introductions</li></ul>
           </div>
         </div>
       </div>
@@ -194,5 +209,6 @@
   </footer>
 
   <script src="js/site.js?v=3"></script>
+  <script src="js/hero.js?v=1"></script>
 </body>
 </html>
